@@ -1,37 +1,82 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-name="-= Reload your playlist F1 =-" group-title="Sports",-= Reload your playlist F1 =-
+#EXTINF:-1 tvg-name="Arryadia HD" tvg-logo="https://i.imgur.com/XjzK3gZ.png" group-title="Sports",Arryadia HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c770/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjNzcwOjE3OTgzMjcwMjc4ODQ6Y2RubGl2ZXR2LnR2OjcyOGY4OTVhNTY2NzcxOGEuOGU3Mzk4N2NjOWUxZTk2ZjM4NDQ5NmU5NzkwYjRmY2U2MGRkZjY4MGI4ZTJjZDdmZWZmMmZmYTAwODRhNzc1Zg
+https://cdnlivetv.tv/secure/api/v1/6add40b02d4a99e07363e7b4/playlist.m3u8?token=NmFkZDQwYjAyZDRhOTllMDczNjNlN2I0OjE3OTgzNTIzOTg0NjE6Y2RubGl2ZXR2LnR2OjI3NjY4MTQxNzgwOWY3ZWYuMGU3YmE2MGQ4ZmU1MDBiYmZhYjA5OTU2ZTJmMWExMmM5MDBjMmQyMzAzMTg0YWJjYWFiZmM4MGM5ZWViNTIzNQ
 
-#EXTINF:-1 tvg-name="1:00 AM EDT Grand Prix of Australia 10/25 [SPORTSNET+]" tvg-logo="https://i.imgur.com/SZtJfOG.png" group-title="Sports",1:00 AM EDT Grand Prix of Australia 10/25 [SPORTSNET+]
+#EXTINF:-1 tvg-name="Canal+ Foot SD FR" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/eb/Canal%2BFoot.png" group-title="Sports",Canal+ Foot SD FR
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/
-https://cdnlivetv.tv/secure/api/v1/6add8cd62d4a99e073941640/playlist.m3u8?token=NmFkZDhjZDYyZDRhOTllMDczOTQxNjQwOjE3OTgzMjcwMjgxMjI6Y2RubGl2ZXR2LnR2OjFkYWNhMGViYjk3OWU1MjcuMzYxNjgwYjcyOWY4ZGFmZGYyODRjNWJkOWNlNGEzYzNkNGIxMzQ2ZmMzMDI1MTAxNDkzNWE4YmNiNWQxNDYzYw
+https://cdnlivetv.tv/secure/api/v1/6add40b22d4a99e07363fead/playlist.m3u8?token=NmFkZDQwYjIyZDRhOTllMDczNjNmZWFkOjE3OTgzNTIzOTg0NjY6Y2RubGl2ZXR2LnR2OjE3ODA3NmM1MGM5NDJhMGMuYjBkMmFlZDM0MTdiMWMyNjU4MmU1ZDE1NTQwZjcwZjU0ZGM1MTAzMGRiMmFmYzAyNWUxMmVjMDM2Y2VjMjA3OQ
 
-#EXTINF:-1 tvg-name="M+ Baloncesto HD ES" tvg-logo="https://i.imgur.com/sJw1HtY.png" group-title="Sports",M+ Baloncesto HD ES
+#EXTINF:-1 tvg-name="DF1 DE" tvg-logo="https://i.imgur.com/IOZICW5.png" group-title="Sports",DF1 DE
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/
-https://cdnlivetv.tv/secure/api/v1/6b1248d52d4a99e073ea38f5/playlist.m3u8?token=NmIxMjQ4ZDUyZDRhOTllMDczZWEzOGY1OjE3OTgzMjcwMjgxMjM6Y2RubGl2ZXR2LnR2OjY5OTE2MjRkODM5N2Q5NTYuMjM3NTkxMDE0MjYyOTIxZjUwMGE3YTc2M2IyY2Q3MmU3MWE1NWZlODkwN2Y1MTAyNmQxNGM3NzliMTI1Y2UxNA
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c7f2/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjN2YyOjE3OTgzNTIzOTg0NzM6Y2RubGl2ZXR2LnR2OjBkZTIwNmZkYTZjZTA2OTIuZjE2OTBjZjQyYWFhZmE2ZGY2Y2Y2MTVkZjNmZmZjNzFmMjk1MWIwOTljZmJhOGUwNGRjODFhNGM0NDMzOWIxOQ
 
-#EXTINF:-1 tvg-name="NBC 4 (WNBC) New York HD US" tvg-logo="https://i.imgur.com/divkttQ.png" group-title="Sports",NBC 4 (WNBC) New York HD US
+#EXTINF:-1 tvg-name="Diema Sport HD BG" tvg-logo="https://i.imgur.com/NFsWTVp.png" group-title="Sports",Diema Sport HD BG
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/
-https://cdnlivetv.tv/secure/api/v1/6add40b02d4a99e07363ddc1/playlist.m3u8?token=NmFkZDQwYjAyZDRhOTllMDczNjNkZGMxOjE3OTgzMjcwMjc4ODY6Y2RubGl2ZXR2LnR2OmYyYWJmYWM1MWQ3NTNlNGMuNGRhNjkyMzgwNDg1ZTQ2OTExZThmNjAxZjQ0YWM2YTJjZDUyMThjMGUxMjE5ZWNiYTdhNTRiYmMyYjUwMTE3ZA
+https://cdnlivetv.tv/secure/api/v1/6add40b32d4a99e07364119c/playlist.m3u8?token=NmFkZDQwYjMyZDRhOTllMDczNjQxMTljOjE3OTgzNTIzOTg0NzE6Y2RubGl2ZXR2LnR2OjNhNzUwNjE4Mzc4ZmE2NDguMzFiNjdlNjc4ZmU2NGU2ZjdjZjg4MWZlOGNmZTJmMTBlYzU5YTc4OGM2Y2ZhODIxYmQzY2M0Mzk5YzliNDRkYw
 
-#EXTINF:-1 tvg-name="Polsat Sport Extra 4 FHD PL" tvg-logo="https://i.imgur.com/UZQvdEA.png" group-title="Sports",Polsat Sport Extra 4 FHD PL
+#EXTINF:-1 tvg-name="Max Sport 3 FHD BG" tvg-logo="https://i.imgur.com/eGiGgZ2.png" group-title="Sports",Max Sport 3 FHD BG
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/
-https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363f492/playlist.m3u8?token=NmFkZDQwYjEyZDRhOTllMDczNjNmNDkyOjE3OTgzMjcwMjc4OTQ6Y2RubGl2ZXR2LnR2OmQ2MTkwODBiNGNjMGUyMTguZWI0ZGI0Mzg0NDI2NTI3MDA3NmM3MDc3MTMwZTFkZjZhZTZhYmMyNDdlM2JkNWEyYTU0MDgzYTJjNTMxN2QwZA
+https://cdnlivetv.tv/secure/api/v1/6add40b32d4a99e0736411de/playlist.m3u8?token=NmFkZDQwYjMyZDRhOTllMDczNjQxMWRlOjE3OTgzNTIzOTg0ODI6Y2RubGl2ZXR2LnR2OjNiM2YyZWQ5MWRmNDMwMGYuYjZmOGEyY2U3Njk1MWU4MjQyNTEyZWM5NDU1OTQ5ODZmODg1M2Q4NTI5NzcyYjhiYjVlNDhiNDU5NmI4NWNhZA
 
-#EXTINF:-1 tvg-name="Sky Sports F1 HD UK" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1306.png" group-title="Sports",Sky Sports F1 HD UK
+#EXTINF:-1 tvg-name="NHL Network HD US" tvg-logo="https://i.imgur.com/UNZ8bef.png" group-title="Sports",NHL Network HD US
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c85b/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODViOjE3OTgzMjcwMjc4ODQ6Y2RubGl2ZXR2LnR2OmU4ZTQxNjc4YTFhODNkN2EuZDNhM2EyMTI0NmEzYzU0ZGQ1NzQ0MzMxN2FjMWI3ZDlhZTc5Yjc4MTQyOGI4M2NhZjlmMzQwMWE1YjhjNWMxMA
+https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf44/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjQ0OjE3OTgzNTIzOTg0NTY6Y2RubGl2ZXR2LnR2OmM0YWRmMDJhZWE1NWY3MGYuMjUxZTZhYWI1ODRmM2ZiMTI1Yjk4MDlkZjBkYjI4NmVjM2E4ZjAwMmU1ZGYzNzkwN2I5MWYyYmExMGY4YjM3ZQ
 
-#EXTINF:-1 tvg-name="TV4 Hockey SE" tvg-logo="https://i.imgur.com/GZ0rLfa.png" group-title="Sports",TV4 Hockey SE
+#EXTINF:-1 tvg-name="Racing TV HD UK" tvg-logo="https://i.imgur.com/eaVrQU4.png" group-title="Sports",Racing TV HD UK
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c4d3/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjNGQzOjE3OTgzMjcwMjc4ODA6Y2RubGl2ZXR2LnR2OmYwMTUxMGQ2ZmYyOTg2NTEuY2Y4YjNjM2NhOTA4MTVkNzhlM2FmNjU0MjNjN2FmMmM5YzhiNGE3ZjRkZDBmYzhjMjJmZjNmYmVmYjZkMTBjMA
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c8c1/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjOGMxOjE3OTgzNTIzOTg0NzI6Y2RubGl2ZXR2LnR2OjljNzVhMTQ5ZTViZjY4ZTIuMjBiZDMyNmM5YmM3MzYyYTk2YjZhMTliMTc5MGY4ZDkxZTU1Zjk0YWU1ODYzMTE4OWQ1MjZiNzZmZDg4OTEyYw
+
+#EXTINF:-1 tvg-name="Sky Sport 2 NZ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Sky_Sport_2_DE_Logo_2020.svg/960px-Sky_Sport_2_DE_Logo_2020.svg.png" group-title="Sports",Sky Sport 2 NZ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/
+https://cdnlivetv.tv/secure/api/v1/6add40b32d4a99e073641041/playlist.m3u8?token=NmFkZDQwYjMyZDRhOTllMDczNjQxMDQxOjE3OTgzNTIzOTg0ODQ6Y2RubGl2ZXR2LnR2OmZkNDJmMjA2OTFmZjE0ZGEuYTA1ZWIwNTQ0MmMxNjI2MjA5YzEyMjQ4NDJkZDQ0MDFjM2M5MDNhZDc3OGMxYTE2NzcxNDllZjE2MGI2ZjA3Nw
+
+#EXTINF:-1 tvg-name="Spor Smart FHD TR" tvg-logo="https://i.imgur.com/blu6v6P.png" group-title="Sports",Spor Smart FHD TR
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/
+https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363f5c2/playlist.m3u8?token=NmFkZDQwYjEyZDRhOTllMDczNjNmNWMyOjE3OTgzNTIzOTg0ODE6Y2RubGl2ZXR2LnR2OmY3YzRjNDM2OTk1MmMxNzMuZjc5MzIzYjk3YzAxNTYyNzhiOTNjNWY0ZjY5YmE0NWY0YzNkYmI1YTE2MTA1ZWJjYmU2NTIyNGEyNDhlMzEyOQ
+
+#EXTINF:-1 tvg-name="Sport TV 4  PT" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/88/Action24-logo-small.png" group-title="Sports",Sport TV 4  PT
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/
+https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363fa7b/playlist.m3u8?token=NmFkZDQwYjEyZDRhOTllMDczNjNmYTdiOjE3OTgzNTIzOTg0ODY6Y2RubGl2ZXR2LnR2OmRhYjAzMzJiZmFlNmRiNjMuN2NmNTk2NDdhYzQyNDBlZTgzZWI3YWViMjNjYTE5NzViMTAzMGJjOTZlZTAzMjJmZDNjY2IxMDM2MmUxZWY4NA
+
+#EXTINF:-1 tvg-name="Sportsnet  East FHD CA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Logo_Sportsnet_2011.svg/960px-Logo_Sportsnet_2011.svg.png" group-title="Sports",Sportsnet  East FHD CA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/
+https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363ed30/playlist.m3u8?token=NmFkZDQwYjEyZDRhOTllMDczNjNlZDMwOjE3OTgzNTIzOTg0NzU6Y2RubGl2ZXR2LnR2Ojk1OGQ1ODAxMGRmZDVkY2YuYjYwMGU1YjY0MzRiMjYzMTI1NzE1NzM3MjA2ZjYzM2FjZmYxYTFjMzZhOWE1N2M5Mzg4NmE1NzMxOGY1MDA2Yg
+
+#EXTINF:-1 tvg-name="Sportsnet Ontario FHD CA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Logo_Sportsnet_2011.svg/960px-Logo_Sportsnet_2011.svg.png" group-title="Sports",Sportsnet Ontario FHD CA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/
+https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363ed2d/playlist.m3u8?token=NmFkZDQwYjEyZDRhOTllMDczNjNlZDJkOjE3OTgzNTIzOTg0ODA6Y2RubGl2ZXR2LnR2OjU1Mjk2YWQ3NTNhYWNjNjguZjllYzkwMWQ3NWU4MWVhNGE1ZWFjMTM3NjBiOWRjNzBiN2Q4M2U0YWExNmRiNjA4NjA3YjgzNWJhZjdlZTg3MQ
+
+#EXTINF:-1 tvg-name="TELEMUNDO" tvg-logo="https://i.imgur.com/k9HWuXP.png" group-title="Sports",TELEMUNDO
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/
+https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363eb6b/playlist.m3u8?token=NmFkZDQwYjEyZDRhOTllMDczNjNlYjZiOjE3OTgzNTIzOTg0NzQ6Y2RubGl2ZXR2LnR2OmMxMTYwNTViM2IxNDJmMWYuM2Y5ZmIwZWIwZmE1MzA1ZThlOGQ5ZWIwY2UzMjE4Nzg0ZGY5MTU1MDA5ZGU3YjgwNDUyY2ZjZDJmYmM3NDczYQ
+
+#EXTINF:-1 tvg-name="USA Fox Sports 1" tvg-logo="https://i.imgur.com/5WBWruX.png" group-title="Sports",USA Fox Sports 1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/
+https://cdnlivetv.tv/secure/api/v1/6add40b02d4a99e07363dd28/playlist.m3u8?token=NmFkZDQwYjAyZDRhOTllMDczNjNkZDI4OjE3OTgzNTIzOTg0ODE6Y2RubGl2ZXR2LnR2OmI0NjAwODc3ODk1OGEyZGQuYWZhZGMwN2E1NmM4YzY5ZGYwN2JhOTMwNzhiZDRlZmQ4M2YxN2RhZDliNGYzNTQ1MTVlODM5N2VkMDc5NzVhNA
+
+#EXTINF:-1 tvg-name="VIP beIN SPORTS 2 FHD KSA" group-title="Sports",VIP beIN SPORTS 2 FHD KSA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/
+https://cdnlivetv.tv/secure/api/v1/6add40b02d4a99e07363df18/playlist.m3u8?token=NmFkZDQwYjAyZDRhOTllMDczNjNkZjE4OjE3OTgzNTIzOTg0ODU6Y2RubGl2ZXR2LnR2OjUzZGVlNmJjZmQ5MmExOTAuMjMzNzU3YjJiYmFjMzg4ZGZhZTk2ZTZjZmUyNjlhZTk2MzgzNjIxZjk5MzdlMWU4YTBkNDA5OTgyZTZhNWM3Mg
+
+#EXTINF:-1 tvg-name="Willow Cricket Extra FHD US" tvg-logo="https://i.imgur.com/v7nSm7M.png" group-title="Sports",Willow Cricket Extra FHD US
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/
+https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf57/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjU3OjE3OTgzNTIzOTg0ODE6Y2RubGl2ZXR2LnR2OmQ3MmQ2OGRhZDhmZmRlOTIuNTQyNGU1NmQwM2ZhYTBmNTE4ZTEzNGYxNDYwMDNhNmM1NDkyMjE1OWMwOWUyNmI2ZTdiYzYzNjk4YTNmNzljMw
 
