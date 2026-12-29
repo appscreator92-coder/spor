@@ -1,7 +1,22 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-name="Willow Cricket HD" tvg-logo="https://i.imgur.com/v7nSm7M.png" group-title="Sports",Willow Cricket HD
+#EXTINF:-1 tvg-name="Diema Sport 2 HD BG" tvg-logo="https://i.imgur.com/Rtoc3ZX.png" group-title="Sports",Diema Sport 2 HD BG
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/
-https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf58/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjU4OjE3OTg1ODA2NTUxNTY6Y2RubGl2ZXR2LnR2OjRlMWEzOWNjODhhYWVkZDYuZDkyNDJmMzgzZDAxMmE4OGI3NTI3MjU3MzRjOGNmNjU1MTk5ZjhmNjQwZTM1MjY2NTc2NjJmNGVlZWY2OTVkNw
+https://cdnlivetv.tv/secure/api/v1/6add40b32d4a99e073641198/playlist.m3u8?token=NmFkZDQwYjMyZDRhOTllMDczNjQxMTk4OjE3OTg2MDAxOTIwNTg6Y2RubGl2ZXR2LnR2OjViNDg1Y2IwNmFkZTcxOGYuM2EzNWZmOTBkNWFiYzEyNTA0Yzg0ODRlMWNkN2MwZGMxZjRhZGIzMTdjZTA5NTEwZmVkYzJmOWJkZTFhZTFhYw
+
+#EXTINF:-1 tvg-name="Nova Sport HD BG" tvg-logo="https://i.imgur.com/bQvS1E8.png" group-title="Sports",Nova Sport HD BG
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/
+https://cdnlivetv.tv/secure/api/v1/6add40b32d4a99e0736411f4/playlist.m3u8?token=NmFkZDQwYjMyZDRhOTllMDczNjQxMWY0OjE3OTg2MDAxOTIwNTk6Y2RubGl2ZXR2LnR2OjBhNjNiZGNhMzMwMTA4MmYuMDIwMmJhYmYxMjk3YmVjMGMzMjgxNjg4NDA3MmM5MzE4YjQ1ZTEyNDA2ZDcyOTk2NGY1YmMyZWM1MzJmMjVmYQ
+
+#EXTINF:-1 tvg-name="Sky Sports Action HD UK" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1333.png" group-title="Sports",Sky Sports Action HD UK
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c86c/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODZjOjE3OTg2MDAxOTIwMzM6Y2RubGl2ZXR2LnR2OjFhYjJkOTQwNWViYWIzY2MuNjg3ZjFiNTM0Y2RjYzRjMmY2YjdkMmYzZmFhZjVkN2UwZDY0MmQ3ZWJmYzQyMDY2ODY0OWJiMGZiMjY5YWU0NA
+
+#EXTINF:-1 tvg-name="V Sport 1 SE" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/6c/V_Sport_1_2020.svg" group-title="Sports",V Sport 1 SE
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c4f6/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjNGY2OjE3OTg2MDAxOTIwMzU6Y2RubGl2ZXR2LnR2OmMwZGM3NDk1YWMwYzYxODEuOGNmNzY4M2RjZjM1ZGY3MDVhOTllMzVlMjc4ZmUwM2U4ODY1NTZmZDNlOTVmMGVlOTA3Y2U2NzZmYTA0ZTljNw
 
