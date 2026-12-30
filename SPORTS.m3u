@@ -1,7 +1,12 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-name="Sky Sports Action HD UK" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1333.png" group-title="Sports",Sky Sports Action HD UK
+#EXTINF:-1 tvg-name="MatchTV RU" group-title="Sports",MatchTV RU
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c86c/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODZjOjE3OTg2NDQ5MTY2Mzg6Y2RubGl2ZXR2LnR2OjJiNjE0ODVhYjgyZDY5NGEuMDQ4MDRmZWM3Y2RmZjdkYzBmZWE3ZDQ1ZjgyZDg0ZmNiM2IzMzk0NjBiMTRhMWFkYzAzODAzNDMwZDM0MDYzNQ
+https://cdnlivetv.tv/secure/api/v1/6add40b02d4a99e07363e8f1/playlist.m3u8?token=NmFkZDQwYjAyZDRhOTllMDczNjNlOGYxOjE3OTg2NzE5NzE4ODE6Y2RubGl2ZXR2LnR2OjU5YjNiZjYxODk5MWQ4MWEuODBhMTNmZTJlNjdiMjhiOTdkMTc3MWE0YmYyNzFkMTYwYzkxNGZiMjAwM2ZkODRkZjUxMjg4MjAwMTVmN2RlYg
+
+#EXTINF:-1 tvg-name="Premier Sports 1 Ireland FHD UK" tvg-logo="https://i.imgur.com/eOybZMU.png" group-title="Sports",Premier Sports 1 Ireland FHD UK
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363ca48/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjYTQ4OjE3OTg2NzE5NzE4NzE6Y2RubGl2ZXR2LnR2OjY5YTMxNzA4NmVjYTAxODEuODJlNDQyZTUzMjU1MDM3MWU4NzFiODkzNjRhZDZkNWQzNTU5ODQ5YjVmNDkxM2UzYzBlNWIzM2QyMGM2Yjc5Ng
 
